@@ -1,0 +1,33 @@
+
+:root {
+  font-family: "Inter", "Cairo", sans-serif;
+
+  --primary: #142c27;
+  --primary-light: #1d4037;
+  --gold: #c6a36a;
+  --gold-hover: #ad8952;
+
+  --background: #f5f3ee;
+  --surface: #ffffff;
+  --text: #242424;
+  --text-muted: #777d79;
+  --border: #e6e4de;
+
+  --shadow: 0 10px 35px rgba(20, 44, 39, 0.08);
+  --radius: 16px;
+  --container: 1200px;
+
+  --transition: 0.3s ease;
+}
+
+[data-theme="dark"] {
+  --background: #101916;
+  --surface: #19241f;
+  --text: #f5f3ee;
+  --text-muted: #a6b0aa;
+  --border: #34413a;
+
+  --primary: #24473c;
+  --primary-light: #315b4d;
+  --shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
